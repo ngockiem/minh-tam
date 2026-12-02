@@ -1,0 +1,8 @@
+{
+  "name": "Xây Dựng & Sửa Chữa Minh Tâm",
+  "description": "Nhà thầu xây dựng dân dụng, cải tạo nhà ở và giải pháp kỹ thuật điện nước uy tín tại TP.HCM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

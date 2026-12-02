@@ -1,0 +1,38 @@
+Hãy chuyển đổi toàn bộ các màn hình HTML và file Design System đính kèm từ Stitch thành một dự án web tĩnh đa trang hoàn chỉnh sử dụng thuần **HTML5, Tailwind CSS và Vanilla JavaScript** (không dùng framework hay bundler) để có thể mở trực tiếp trên trình duyệt (`file://`) và deploy ngay lên **GitHub Pages** (subpath) hoặc **Cloudflare Pages**.
+### 1. Kiến trúc thư mục chuẩn & sẵn sàng nâng cấp lên React / Next.js
+Tách biệt hoàn toàn giữa **Dữ liệu (Data) – Giao diện (Markup) – Logic (JS)**:
+- `/*.html`: Các trang HTML độc lập ở thư mục gốc (`index.html`, `dich-vu.html`, `bang-gia.html`, v.v.), chỉ giữ cấu trúc layout khung và các mount container.
+- `assets/config/tailwind.config.js`: Cấu hình `tailwind.config` với đầy đủ token màu sắc, font chữ, spacing, radius từ file Design System đính kèm để có thể copy trực tiếp sang React/Next.js về sau.
+- `assets/css/main.css`: CSS bổ sung (banner thông báo, shadow, hiệu ứng accordion, khóa scroll khi mở drawer/menu, `prefers-reduced-motion`).
+- `assets/data/*.js`: Lưu toàn bộ dữ liệu lặp lại (hình ảnh, navigation/mega menu, dịch vụ, bảng giá, đội ngũ, ca thực tế, chi nhánh...) dưới namespace `window.<Brand>Data` để render động ra HTML.
+- `assets/js/components/layout.js`: Render dùng chung Top Demo Notice, Header, Mega Menu, Mobile Drawer, Footer và nút Page Top cho mọi trang.
+- `assets/js/modules/*.js`: Các module tương tác tái sử dụng (`headerMenu.js`, `beforeAfter.js`, `faqAccordion.js`, `bookingForm.js`, ...).
+- `assets/js/pages/*.js`: Controller riêng cho từng trang HTML.
+- Sử dụng `<script defer src="./assets/...">` (không dùng ES Module `import/export` để tránh lỗi CORS khi mở local `file://`) và **100% đường dẫn tương đối (`./`)** cho toàn bộ liên kết trang, CSS, JS, SVG và hình ảnh.
+- Nếu môi trường dự án có `vite.config.ts`, cập nhật plugin build (`closeBundle`) để tự động copy toàn bộ các file `.html`, `assets/` và `images/` vào `dist/`.
+### 2. Quản lý & tối ưu hình ảnh (WebP theo thư mục)
+- Căn cứ vào file hướng dẫn vị trí ảnh đính kèm (`*_image_asset_placement_guide.md`) và các ảnh đã upload:
+  - Phân loại ảnh vào các thư mục con rõ ràng trong `images/` (ví dụ: `images/clinic/`, `images/services/`, `images/technology/`, `images/doctors/`, `images/nurses/`, `images/cases/`, `images/maps/`).
+  - **Chuyển đổi toàn bộ ảnh JPG/PNG sang định dạng `.webp`** (auto-orient, strip metadata, quality ~85) để tối ưu tốc độ tải; giữ nguyên file SVG (favicon, logo).
+  - Tập trung toàn bộ đường dẫn ảnh và `alt` mô tả chuẩn tiếng Việt tại `assets/data/media.js` với đường dẫn `./images/<nhom>/<ten-file>.webp`.
+### 3. Thanh thông báo mẫu, Header, Điều hướng & Page Top
+- **Top Demo Notice (đầu trang)**:
+  - Xóa bỏ dòng credit/demo ở dưới Footer (chỉ giữ bản quyền ở đáy trang).
+  - Thay bằng thanh thông báo nền xanh (`#1e3a8a`, chữ trắng `#ffffff`) ở trên cùng của trang (nằm trên `<header>`), **cuộn tự nhiên theo trang (không fixed)**, hiển thị logo SVG `NK` đính kèm (chuyển màu trắng bằng CSS `filter: brightness(0) invert(1)`) cùng nội dung: *"Đây là trang web mẫu — nội dung không có thực và là sản phẩm của **NK làm web**."*
+- **Header & Mega Menu**:
+  - Khi ở đầu trang (`scrollY = 0`), `<header>` nằm ngay dưới thanh thông báo xanh; khi cuộn chuột xuống vượt qua thanh thông báo, `<header>` tự động chuyển sang **`fixed` ở mép trên cùng** trên cả desktop lẫn di động (kèm spacer giữ nguyên chiều cao để không bị giật bố cục) và đồng bộ biến CSS `--site-header-h`.
+  - Các mục chính trên thanh menu top phải là thẻ `<a>` bấm vào là chuyển thẳng sang trang tương ứng (`dich-vu.html`, `bang-gia.html`, ...); rê chuột/focus vào mới mở Mega Menu thả xuống và giữ nguyên toàn bộ liên kết bên trong Mega Menu.
+  - Quản lý trạng thái ẩn/hiện các pane Mega Menu bằng cách bật/tắt cả `hidden` và `grid` để tránh xung đột ưu tiên CSS của Tailwind.
+- **Sticky Sub-nav & Tối ưu Responsive Mobile**:
+  - Nếu trang con có thanh mục lục neo (`subnav`), trên desktop (`lg:`) thanh này bám dính sát ngay dưới header cố định (`lg:sticky lg:top-[var(--site-header-h)]`), còn trên di động (`< 1024px`) để `static` không chạy theo màn hình.
+  - Trên di động, các thẻ có badge/pill cạnh tiêu đề hoặc nhóm tab chuyển đổi hẹp phải tự động xếp tầng (`flex-col` / pill lên trên bên trái, tab xuống hàng dưới) để tránh rớt chữ và mất cân đối.
+- **Nút Page Top (Lên đầu trang)**:
+  - Tạo nút nổi ở góc dưới phải (tự hiện khi cuộn xuống > 320px, tự ẩn khi mở mobile menu/drawer) với hiệu ứng cuộn lên đầu trang mượt mà bằng `requestAnimationFrame` easing (tạm tắt `scroll-behavior: smooth` trong lúc chạy animation để không bị khựng và hủy ngay nếu người dùng tự cuộn).
+### 4. Typography, Nội dung & Tương tác
+- Nhúng Google Fonts hỗ trợ đầy đủ tiếng Việt (`Plus Jakarta Sans` cho tiêu đề, `Be Vietnam Pro` cho nội dung/UI) và Material Symbols Outlined.
+- Giữ nguyên 100% nội dung tiếng Việt, tinh thần thiết kế, logo SVG inline từ Stitch và không dùng `window.alert`/`window.open`.
+- Cài đặt đầy đủ tương tác JS thực tế: Mobile Drawer (`z-[60]`), Tabs Master–Detail, lọc & tìm kiếm bảng giá realtime, Slide-over Drawer (reset inline transform/opacity khi chuyển giữa desktop/mobile), tính trả góp, thanh kéo so sánh Before/After (hỗ trợ chuột, cảm ứng, bàn phím và đồng bộ lại kích thước khi ảnh load), Accordion FAQ mượt và kiểm tra hợp lệ form đặt lịch (regex SĐT Việt Nam).
+### 5. Hoàn thiện bàn giao cho GitHub Pages / Cloudflare Pages
+- Kiểm tra cú pháp toàn bộ file JS (`node --check`), xác minh không còn link hay đường dẫn ảnh lỗi.
+- Tạo/cập nhật `.gitignore` chuẩn (loại trừ `node_modules/`, `dist/`, `.env*`, file nguồn upload thô) và viết `README.md` tiếng Việt mô tả cấu trúc dự án cùng hướng dẫn deploy lên GitHub Pages & Cloudflare Pages.
+- Xuất đầy đủ mã nguồn trọn vẹn, không viết tắt hay lược bỏ code. You can hotlink images from the html
