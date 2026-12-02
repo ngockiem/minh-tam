@@ -6,7 +6,7 @@
     <title>Xây Dựng &amp; Sửa Chữa Minh Tâm — Nhà Thầu Dân Dụng Uy Tín</title>
     <meta
       name="description"
-      content="Nhà thầu xây dựng dân dụng, cải tạo nhà ở và giải pháp kỹ thuật điện nước uy tín tại TP.HCM."
+      content="Nhà thầu xây dựng dân dụng, cải tạo nhà ở và giải pháp kỹ thuật điện nước uy tín tại TP.HCM. (Trang web mẫu demo bởi NK làm web)"
     />
     <meta property="og:title" content="Xây Dựng &amp; Sửa Chữa Minh Tâm — Nhà Thầu Dân Dụng Uy Tín" />
     <meta
@@ -25,9 +25,2138 @@
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./assets/css/site.css" />
   </head>
   <body class="bg-surface text-on-surface font-body antialiased">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div class="min-h-screen flex flex-col bg-surface text-on-surface overflow-x-clip">
+      <!-- Top Demo Notice (NK làm web) -->
+      <div id="top" class="demo-notice" role="note">
+        <div class="demo-notice-inner">
+          <img
+            class="demo-notice-logo"
+            src="./images/NK.svg"
+            alt="NK làm web"
+            width="42"
+            height="20"
+          />
+          <p>
+            Đây là trang web mẫu — nội dung không có thực và là sản phẩm của
+            <strong>NK làm web</strong>.
+          </p>
+        </div>
+      </div>
+
+      <!-- 1. Sticky Header & Mobile Drawer -->
+      <header class="sticky top-0 z-50 bg-surface/95 backdrop-blur-sm border-b border-outline-subtle">
+        <div
+          class="max-w-7xl mx-auto px-4 lg:px-6 h-16 lg:h-20 flex items-center justify-between gap-2 sm:gap-4 lg:gap-8"
+        >
+          <!-- Zone 1: Brand Logo & Wordmark -->
+          <a
+            href="#top"
+            class="flex items-center gap-2.5 shrink-0 min-w-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+          >
+            <div class="w-9 h-9 lg:w-11 lg:h-11 rounded bg-secondary flex items-center justify-center shrink-0">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                class="w-5 h-5 lg:w-[26px] lg:h-[26px]"
+              >
+                <path d="M3 20H21" stroke="#EA580C" stroke-width="2" stroke-linecap="round" />
+                <path
+                  d="M5 20V10L12 4L19 10V20"
+                  stroke="#FFFFFF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 20V14H15V20"
+                  stroke="#EA580C"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path d="M12 4V2" stroke="#EA580C" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="flex flex-col min-w-0">
+              <span class="font-title font-bold text-base sm:text-lg leading-tight text-on-surface whitespace-nowrap">
+                Minh Tâm
+              </span>
+              <span class="font-label text-[11px] sm:text-xs font-semibold leading-tight text-primary whitespace-nowrap">
+                Công Ty Xây Dựng
+              </span>
+            </div>
+          </a>
+
+          <!-- Zone 2: Desktop Navigation -->
+          <nav id="desktop-nav" aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-4">
+            <a
+              href="#dich-vu"
+              data-nav-id="dich-vu"
+              class="nav-construction font-label text-[15px] font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+            >
+              Dịch vụ
+            </a>
+            <a
+              href="#cong-trinh"
+              data-nav-id="cong-trinh"
+              class="nav-construction font-label text-[15px] font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+            >
+              Công trình
+            </a>
+            <a
+              href="#bang-gia"
+              data-nav-id="bang-gia"
+              class="nav-construction font-label text-[15px] font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+            >
+              Bảng giá
+            </a>
+            <a
+              href="#quy-trinh"
+              data-nav-id="quy-trinh"
+              class="nav-construction font-label text-[15px] font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+            >
+              Quy trình
+            </a>
+          </nav>
+
+          <!-- Zone 3: Primary Action + Mobile Menu Trigger -->
+          <div class="flex items-center gap-2 shrink-0">
+            <a
+              href="tel:0909xxxxxx"
+              class="inline-flex items-center justify-center gap-1 sm:gap-2 px-2.5 sm:px-4 lg:px-5 py-1.5 sm:py-2 lg:py-2.5 rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+            >
+              <span class="material-symbols-outlined text-base lg:text-lg" aria-hidden="true">call</span>
+              <span class="font-label text-xs sm:text-sm lg:text-[15px] font-semibold tabular-nums whitespace-nowrap">
+                <span class="sm:hidden">0909.xxx.xxx</span>
+                <span class="hidden sm:inline">Gọi ngay: 0909.xxx.xxx</span>
+              </span>
+            </a>
+
+            <button
+              id="mobile-menu-toggle"
+              type="button"
+              aria-label="Mở menu điều hướng"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
+              class="cursor-pointer lg:hidden inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded border transition-colors duration-150 shrink-0 bg-surface-dim text-on-surface border-outline-subtle hover:bg-surface-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+            >
+              <span
+                id="mobile-menu-icon"
+                class="material-symbols-outlined text-xl transition-transform duration-200"
+                aria-hidden="true"
+              >
+                menu
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Dropdown Backdrop & Panel -->
+        <div
+          id="mobile-menu-backdrop"
+          aria-hidden="true"
+          class="lg:hidden absolute top-full left-0 right-0 h-screen z-40 bg-secondary/40 backdrop-blur-[2px] transition-opacity duration-200 opacity-0 pointer-events-none"
+        ></div>
+        <div
+          id="mobile-menu"
+          class="lg:hidden absolute top-full left-0 right-0 z-50 bg-surface border-b border-outline-subtle shadow-lg px-4 py-3 transition-all duration-200 opacity-0 -translate-y-4 pointer-events-none"
+        >
+          <nav class="flex flex-col gap-1" aria-label="Menu di động">
+            <a
+              href="#dich-vu"
+              data-nav-id="dich-vu"
+              class="py-2.5 px-3 rounded font-label text-sm font-semibold transition-colors text-on-surface hover:text-primary hover:bg-surface-dim"
+            >
+              Dịch vụ thi công
+            </a>
+            <a
+              href="#cong-trinh"
+              data-nav-id="cong-trinh"
+              class="py-2.5 px-3 rounded font-label text-sm font-semibold transition-colors text-on-surface hover:text-primary hover:bg-surface-dim"
+            >
+              Công trình tiêu biểu
+            </a>
+            <a
+              href="#bang-gia"
+              data-nav-id="bang-gia"
+              class="py-2.5 px-3 rounded font-label text-sm font-semibold transition-colors text-on-surface hover:text-primary hover:bg-surface-dim"
+            >
+              Bảng giá tham khảo
+            </a>
+            <a
+              href="#quy-trinh"
+              data-nav-id="quy-trinh"
+              class="py-2.5 px-3 rounded font-label text-sm font-semibold transition-colors text-on-surface hover:text-primary hover:bg-surface-dim"
+            >
+              Quy trình làm việc
+            </a>
+            <a
+              href="#bao-gia"
+              class="py-2.5 px-3 rounded font-label text-sm font-semibold text-primary hover:bg-primary-container/40 transition-colors"
+            >
+              Đặt lịch khảo sát
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="flex-1">
+        <!-- 2. Hero Visual Slideshow -->
+        <section
+          id="hero-slider-section"
+          class="relative w-full overflow-hidden bg-secondary border-b border-outline-subtle"
+          aria-label="Hình ảnh công trình thực tế Minh Tâm"
+        >
+          <div class="relative w-full h-[225px] sm:h-[420px] lg:h-[66vh] lg:min-h-[440px] lg:max-h-[600px]">
+            <!-- Slide 1 (Default) -->
+            <div class="hero-slide absolute inset-0 transition-opacity duration-700 ease-out opacity-100 z-10">
+              <img
+                src="./images/hero_slide_1.webp"
+                alt="Đội ngũ kỹ sư và thợ Công Ty Xây Dựng Minh Tâm tại công trình thi công"
+                loading="eager"
+                onerror="this.onerror=null;this.src='./images/hero_renovation.webp';"
+                class="w-full h-full object-cover object-center"
+              />
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="hero-slide absolute inset-0 transition-opacity duration-700 ease-out opacity-0 pointer-events-none z-0">
+              <img
+                src="./images/hero_slide_2.webp"
+                alt="Kiến trúc nhà phố hoàn thiện bởi Công Ty Xây Dựng Minh Tâm"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='./images/hero_renovation.webp';"
+                class="w-full h-full object-cover object-center"
+              />
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="hero-slide absolute inset-0 transition-opacity duration-700 ease-out opacity-0 pointer-events-none z-0">
+              <img
+                src="./images/hero_slide_3.webp"
+                alt="Không gian nội thất hoàn thiện sạch đẹp sau cải tạo bởi Công Ty Xây Dựng Minh Tâm"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='./images/hero_renovation.webp';"
+                class="w-full h-full object-cover object-center"
+              />
+            </div>
+
+            <!-- Architectural Vignette Overlay -->
+            <div
+              aria-hidden="true"
+              class="absolute inset-0 z-10 pointer-events-none"
+              style="background-image: linear-gradient(to top, rgba(30, 41, 59, 0.36) 0%, rgba(30, 41, 59, 0.06) 45%, rgba(30, 41, 59, 0.18) 100%);"
+            ></div>
+
+            <!-- Controls -->
+            <button
+              id="hero-prev"
+              type="button"
+              aria-label="Ảnh trước"
+              class="cursor-pointer inline-flex absolute left-3 lg:left-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 lg:w-11 lg:h-11 rounded-full bg-surface/90 text-on-surface border border-outline-subtle items-center justify-center hover:bg-surface transition-colors duration-150 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+            >
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">chevron_left</span>
+            </button>
+
+            <button
+              id="hero-next"
+              type="button"
+              aria-label="Ảnh tiếp theo"
+              class="cursor-pointer inline-flex absolute right-3 lg:right-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 lg:w-11 lg:h-11 rounded-full bg-surface/90 text-on-surface border border-outline-subtle items-center justify-center hover:bg-surface transition-colors duration-150 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+            >
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">chevron_right</span>
+            </button>
+
+            <!-- Indicator Dots -->
+            <div
+              class="absolute bottom-3.5 lg:bottom-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2"
+              role="tablist"
+              aria-label="Chọn ảnh công trình"
+            >
+              <button
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-label="Slide 1"
+                class="hero-dot cursor-pointer h-2 rounded-full transition-all duration-300 w-7 lg:w-8 bg-safety-orange focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              ></button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-label="Slide 2"
+                class="hero-dot cursor-pointer h-2 rounded-full transition-all duration-300 w-2.5 bg-surface/75 hover:bg-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              ></button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-label="Slide 3"
+                class="hero-dot cursor-pointer h-2 rounded-full transition-all duration-300 w-2.5 bg-surface/75 hover:bg-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              ></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2B. Company Introduction & Credentials Section -->
+        <section id="gioi-thieu" class="bg-surface-dim border-b border-outline-subtle py-8 lg:py-16">
+          <div class="max-w-7xl mx-auto px-4 lg:px-6 flex flex-col gap-6 lg:gap-8">
+            <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-3.5 lg:gap-5">
+              <div class="inline-flex items-center gap-2 text-xs sm:text-sm font-label font-semibold text-on-primary-container">
+                <span class="material-symbols-outlined text-safety-orange text-base sm:text-lg" aria-hidden="true">
+                  engineering
+                </span>
+                <span>Công Ty Xây Dựng Minh Tâm</span>
+                <span aria-hidden="true" class="text-outline">·</span>
+                <span class="text-on-surface-muted">TP.HCM &amp; Khu Vực Lân Cận</span>
+              </div>
+
+              <h1
+                class="font-display font-extrabold text-on-surface text-balance"
+                style="font-size: clamp(1.625rem, 3.2vw, 2.75rem); line-height: 1.2"
+              >
+                Xây Dựng Nhà Ở, Cải Tạo Toàn Diện &amp; Giải Pháp Kỹ Thuật Chuyên Nghiệp
+              </h1>
+
+              <p class="font-body text-sm sm:text-base lg:text-[17px] leading-relaxed text-on-surface-muted text-pretty max-w-2xl">
+                Đội ngũ kỹ sư và thợ lành nghề trực tiếp đảm nhận từ thi công xây mới, nâng cấp kiến
+                trúc đến hoàn thiện kỹ thuật điện nước. Khảo sát chuẩn xác, dự toán minh bạch và bàn
+                giao đúng tiến độ.
+              </p>
+
+              <!-- Dual CTA Buttons -->
+              <div class="w-full sm:w-auto flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
+                <a
+                  href="#bao-gia"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-150 font-label text-[15px] font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+                >
+                  <span>Nhận Báo Giá Miễn Phí</span>
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a
+                  href="#cong-trinh"
+                  class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded bg-surface text-on-surface border border-outline hover:bg-surface-container transition-colors duration-150 font-label text-[15px] font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+                >
+                  Xem Công Trình Thực Tế
+                </a>
+              </div>
+
+              <!-- 3 Compact Trust Commitments -->
+              <div class="pt-1 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs sm:text-[13px] font-label font-semibold text-on-surface">
+                <div class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-safety-orange text-lg shrink-0" aria-hidden="true">
+                    schedule
+                  </span>
+                  <span>Khảo sát trong 24h</span>
+                </div>
+                <span aria-hidden="true" class="hidden sm:inline text-outline">·</span>
+                <div class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-safety-orange text-lg shrink-0" aria-hidden="true">
+                    verified_user
+                  </span>
+                  <span>Bảo hành rõ ràng</span>
+                </div>
+                <span aria-hidden="true" class="hidden sm:inline text-outline">·</span>
+                <div class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-safety-orange text-lg shrink-0" aria-hidden="true">
+                    cleaning_services
+                  </span>
+                  <span>Bàn giao sạch sẽ</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Company Credentials Row -->
+            <div
+              id="stats-grid"
+              class="grid grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6 text-center pt-6 border-t border-outline-subtle"
+            >
+              <div class="flex flex-col items-center gap-1">
+                <span
+                  class="stat-counter font-headline font-bold text-2xl lg:text-[32px] lg:leading-10 text-primary tabular-nums"
+                  data-target="10"
+                  data-suffix="+ Năm"
+                >
+                  10+ Năm
+                </span>
+                <span class="font-label text-xs sm:text-[13px] font-semibold text-on-surface-muted">
+                  <span class="sm:hidden">Kinh nghiệm thi công</span>
+                  <span class="hidden sm:inline">Kinh nghiệm thi công dân dụng</span>
+                </span>
+              </div>
+
+              <div class="flex flex-col items-center gap-1">
+                <span
+                  class="stat-counter font-headline font-bold text-2xl lg:text-[32px] lg:leading-10 text-primary tabular-nums"
+                  data-target="350"
+                  data-suffix="+"
+                >
+                  350+
+                </span>
+                <span class="font-label text-xs sm:text-[13px] font-semibold text-on-surface-muted">
+                  <span class="sm:hidden">Công trình bàn giao</span>
+                  <span class="hidden sm:inline">Công trình đã bàn giao</span>
+                </span>
+              </div>
+
+              <div class="flex flex-col items-center gap-1">
+                <span
+                  class="stat-counter font-headline font-bold text-2xl lg:text-[32px] lg:leading-10 text-primary tabular-nums"
+                  data-target="100"
+                  data-suffix="%"
+                >
+                  100%
+                </span>
+                <span class="font-label text-xs sm:text-[13px] font-semibold text-on-surface-muted">
+                  <span class="sm:hidden">Minh bạch dự toán</span>
+                  <span class="hidden sm:inline">Minh bạch dự toán chi tiết</span>
+                </span>
+              </div>
+
+              <div class="flex flex-col items-center gap-1">
+                <span
+                  class="stat-counter font-headline font-bold text-2xl lg:text-[32px] lg:leading-10 text-primary tabular-nums"
+                  data-target="24"
+                  data-suffix=" Tháng"
+                >
+                  24 Tháng
+                </span>
+                <span class="font-label text-xs sm:text-[13px] font-semibold text-on-surface-muted">
+                  <span class="sm:hidden">Bảo hành kết cấu</span>
+                  <span class="hidden sm:inline">Bảo hành kết cấu &amp; chống thấm</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Services Section -->
+        <section id="dich-vu" class="bg-surface py-10 lg:py-16 border-b border-outline-subtle">
+          <div class="max-w-7xl mx-auto px-4 lg:px-6 flex flex-col gap-10 lg:gap-12">
+            <!-- Centered Section Heading -->
+            <div class="flex flex-col items-center text-center gap-2.5 max-w-2xl mx-auto">
+              <span class="w-12 h-1 rounded-full bg-safety-orange" aria-hidden="true"></span>
+              <h2 class="font-headline font-bold text-xl sm:text-2xl lg:text-[32px] lg:leading-10 text-on-surface text-balance">
+                Dịch vụ thi công trọn gói &amp; giải pháp kỹ thuật
+              </h2>
+              <p class="font-body text-sm sm:text-[15px] leading-relaxed text-on-surface-muted text-pretty">
+                Từ xây mới, cải tạo kết cấu đến hoàn thiện kỹ thuật và bảo trì công trình — Minh Tâm
+                trực tiếp triển khai với quy trình kiểm soát chất lượng chặt chẽ.
+              </p>
+            </div>
+
+            <!-- Group A: Xây dựng & Cải tạo chính (16:9) -->
+            <div class="flex flex-col gap-5 lg:gap-6">
+              <div class="flex flex-col items-center text-center gap-1 pb-3 border-b border-outline-subtle">
+                <div class="inline-flex items-center gap-2">
+                  <span class="material-symbols-outlined text-safety-orange text-xl lg:text-2xl shrink-0" aria-hidden="true">
+                    home_work
+                  </span>
+                  <h3 class="font-headline font-bold text-lg sm:text-xl lg:text-2xl text-on-surface text-balance">
+                    Nhóm A — Xây dựng &amp; Cải tạo chính
+                  </h3>
+                </div>
+                <p class="font-body text-xs sm:text-sm text-on-surface-muted">
+                  Thi công kết cấu, nâng cấp không gian và hoàn thiện đồng bộ.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6 items-stretch">
+                <!-- A1 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-video w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_single_story_house.webp"
+                      alt="Xây mới và nâng cấp nhà cấp 4 có gác lửng"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-5 lg:p-6 flex flex-col gap-2.5 flex-1">
+                    <h4 class="font-title font-bold text-base sm:text-lg lg:text-xl text-on-surface text-balance">
+                      Xây mới &amp; nâng cấp nhà cấp 4, gác lửng
+                    </h4>
+                    <p class="font-body text-sm lg:text-[15px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Thi công phần thô và hoàn thiện nhà cấp 4, nâng nền chống ngập, làm gác lửng
+                      sắt hộp hoặc đổ giả chắc chắn.
+                    </p>
+                    <div class="pt-2">
+                      <button
+                        type="button"
+                        data-quote-category="Xây nhà cấp 4"
+                        data-quote-title="Xây mới & nâng cấp nhà cấp 4, gác lửng"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-sm font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Nhận báo giá hạng mục này</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- A2 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-video w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_waterproofing_tiling.webp"
+                      alt="Cải tạo mặt tiền, chống thấm dột và ốp lát gạch"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-5 lg:p-6 flex flex-col gap-2.5 flex-1">
+                    <h4 class="font-title font-bold text-base sm:text-lg lg:text-xl text-on-surface text-balance">
+                      Cải tạo mặt tiền, chống thấm dột, ốp lát gạch
+                    </h4>
+                    <p class="font-body text-sm lg:text-[15px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Xử lý triệt để thấm sân thượng, nhà vệ sinh, tường ngoài; đục nền cũ và ốp lát
+                      gạch men, đá hoa cương thẳng đẹp.
+                    </p>
+                    <div class="pt-2">
+                      <button
+                        type="button"
+                        data-quote-category="Sửa chữa cải tạo"
+                        data-quote-title="Cải tạo mặt tiền, chống thấm dột, ốp lát gạch"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-sm font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Nhận báo giá hạng mục này</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- A3 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-video w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_painting_renovation.webp"
+                      alt="Sơn sửa làm mới nhà cũ trọn gói"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-5 lg:p-6 flex flex-col gap-2.5 flex-1">
+                    <h4 class="font-title font-bold text-base sm:text-lg lg:text-xl text-on-surface text-balance">
+                      Sơn sửa làm mới nhà cũ trọn gói
+                    </h4>
+                    <p class="font-body text-sm lg:text-[15px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Cạo sủi tường bong tróc, dặm vá vết nứt, bả matit và lăn sơn nội ngoại thất
+                      chính hãng, che chắn đồ đạc kỹ lưỡng.
+                    </p>
+                    <div class="pt-2">
+                      <button
+                        type="button"
+                        data-quote-category="Sửa chữa cải tạo"
+                        data-quote-title="Sơn sửa làm mới nhà cũ trọn gói"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-sm font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Nhận báo giá hạng mục này</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- A4 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-video w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_floor_extension.webp"
+                      alt="Thi công nhà phố, nâng tầng và mở rộng diện tích"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-5 lg:p-6 flex flex-col gap-2.5 flex-1">
+                    <h4 class="font-title font-bold text-base sm:text-lg lg:text-xl text-on-surface text-balance">
+                      Thi công nhà phố, nâng tầng &amp; mở rộng
+                    </h4>
+                    <p class="font-body text-sm lg:text-[15px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Nâng tầng sàn giả hoặc đổ bê tông cốt thép, cơi nới phòng ngủ, ban công và
+                      hoàn thiện đồng bộ kiến trúc.
+                    </p>
+                    <div class="pt-2">
+                      <button
+                        type="button"
+                        data-quote-category="Sửa chữa cải tạo"
+                        data-quote-title="Thi công nhà phố, nâng tầng & mở rộng"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-sm font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Nhận báo giá hạng mục này</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- A5 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-video w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_kitchen_bathroom.webp"
+                      alt="Cải tạo phòng bếp và nhà vệ sinh trọn gói"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-5 lg:p-6 flex flex-col gap-2.5 flex-1">
+                    <h4 class="font-title font-bold text-base sm:text-lg lg:text-xl text-on-surface text-balance">
+                      Cải tạo phòng bếp &amp; nhà vệ sinh
+                    </h4>
+                    <p class="font-body text-sm lg:text-[15px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Xây bàn bếp đá hoa cương, thay ống thoát chống hôi, chống thấm sàn 3 lớp và
+                      lắp đặt thiết bị vệ sinh hoàn chỉnh.
+                    </p>
+                    <div class="pt-2">
+                      <button
+                        type="button"
+                        data-quote-category="Sửa chữa cải tạo"
+                        data-quote-title="Cải tạo phòng bếp & nhà vệ sinh"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-sm font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Nhận báo giá hạng mục này</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- A6 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-video w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_structural_reinforcement.webp"
+                      alt="Gia cố kết cấu, xử lý lún nứt và cấy thép"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-5 lg:p-6 flex flex-col gap-2.5 flex-1">
+                    <h4 class="font-title font-bold text-base sm:text-lg lg:text-xl text-on-surface text-balance">
+                      Gia cố kết cấu &amp; xử lý lún nứt
+                    </h4>
+                    <p class="font-body text-sm lg:text-[15px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Khoan cấy thép bằng hóa chất chuyên dụng, gia cố cột dầm, xử lý nứt tường chịu
+                      lực an toàn và bền vững.
+                    </p>
+                    <div class="pt-2">
+                      <button
+                        type="button"
+                        data-quote-category="Sửa chữa cải tạo"
+                        data-quote-title="Gia cố kết cấu & xử lý lún nứt"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-sm font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Nhận báo giá hạng mục này</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Group B: Dịch vụ phụ trợ & Kỹ thuật chuyên môn (4:3) -->
+            <div class="flex flex-col gap-5 lg:gap-6">
+              <div class="flex flex-col items-center text-center gap-1 pb-3 border-b border-outline-subtle">
+                <div class="inline-flex items-center gap-2">
+                  <span class="material-symbols-outlined text-safety-orange text-xl lg:text-2xl shrink-0" aria-hidden="true">
+                    handyman
+                  </span>
+                  <h3 class="font-headline font-bold text-lg sm:text-xl lg:text-2xl text-on-surface text-balance">
+                    Nhóm B — Dịch vụ phụ trợ &amp; Kỹ thuật chuyên môn
+                  </h3>
+                </div>
+                <p class="font-body text-xs sm:text-sm text-on-surface-muted">
+                  Giải pháp kỹ thuật chuyên sâu, triển khai nhanh gọn.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6 items-stretch">
+                <!-- B1 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-[4/3] w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_electrical_plumbing.webp"
+                      alt="Thi công và sửa chữa điện nước dân dụng"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-4 lg:p-5 flex flex-col gap-2.5 flex-1">
+                    <div class="flex items-center gap-2.5">
+                      <div class="w-8 h-8 rounded bg-primary-container flex items-center justify-center shrink-0">
+                        <span class="material-symbols-outlined text-safety-orange text-lg" aria-hidden="true">
+                          electrical_services
+                        </span>
+                      </div>
+                      <h4 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                        Thi công, sửa chữa điện nước dân dụng
+                      </h4>
+                    </div>
+                    <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Đi lại dây điện âm/nổi, thay CB chống giật, hàn ống PPR, lắp bồn cầu, lavabo
+                      và máy bơm nước.
+                    </p>
+                    <div class="pt-1">
+                      <button
+                        type="button"
+                        data-quote-category="Điện nước"
+                        data-quote-title="Thi công, sửa chữa điện nước dân dụng"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-[13px] font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Đặt lịch khảo sát hạng mục</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- B2 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-[4/3] w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_debris_removal.webp"
+                      alt="Đập phá, thu gom và vận chuyển xà bần"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-4 lg:p-5 flex flex-col gap-2.5 flex-1">
+                    <div class="flex items-center gap-2.5">
+                      <div class="w-8 h-8 rounded bg-primary-container flex items-center justify-center shrink-0">
+                        <span class="material-symbols-outlined text-safety-orange text-lg" aria-hidden="true">
+                          local_shipping
+                        </span>
+                      </div>
+                      <h4 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                        Đập phá, thu gom &amp; chở xà bần
+                      </h4>
+                    </div>
+                    <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Đập tường ngăn, đục gạch nền, đóng bao gọn và chở xà bần bằng xe ba gác hoặc xe
+                      tải nhỏ sạch sẽ.
+                    </p>
+                    <div class="pt-1">
+                      <button
+                        type="button"
+                        data-quote-category="Dọn xà bần"
+                        data-quote-title="Đập phá, thu gom & chở xà bần"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-[13px] font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Đặt lịch khảo sát hạng mục</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- B3 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-[4/3] w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_drywall_ceiling.webp"
+                      alt="Đóng trần thạch cao và vách ngăn phòng"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-4 lg:p-5 flex flex-col gap-2.5 flex-1">
+                    <div class="flex items-center gap-2.5">
+                      <div class="w-8 h-8 rounded bg-primary-container flex items-center justify-center shrink-0">
+                        <span class="material-symbols-outlined text-safety-orange text-lg" aria-hidden="true">
+                          grid_view
+                        </span>
+                      </div>
+                      <h4 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                        Đóng trần thạch cao, vách ngăn phòng
+                      </h4>
+                    </div>
+                    <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Làm trần phẳng, trần thả, vách ngăn thạch cao cách âm 2 mặt cho phòng ngủ,
+                      phòng trọ và văn phòng.
+                    </p>
+                    <div class="pt-1">
+                      <button
+                        type="button"
+                        data-quote-category="Sửa chữa cải tạo"
+                        data-quote-title="Đóng trần thạch cao, vách ngăn phòng"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-[13px] font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Đặt lịch khảo sát hạng mục</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- B4 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-[4/3] w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_aluminum_glass_roofing.webp"
+                      alt="Lắp đặt cửa nhôm Xingfa, lan can và mái tôn"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-4 lg:p-5 flex flex-col gap-2.5 flex-1">
+                    <div class="flex items-center gap-2.5">
+                      <div class="w-8 h-8 rounded bg-primary-container flex items-center justify-center shrink-0">
+                        <span class="material-symbols-outlined text-safety-orange text-lg" aria-hidden="true">
+                          door_sliding
+                        </span>
+                      </div>
+                      <h4 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                        Cửa nhôm kính, lan can &amp; mái tôn
+                      </h4>
+                    </div>
+                    <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Gia công lắp đặt cửa nhôm Xingfa, vách kính cường lực, lan can sắt hộp và lợp
+                      mái tôn cách nhiệt.
+                    </p>
+                    <div class="pt-1">
+                      <button
+                        type="button"
+                        data-quote-category="Sửa chữa cải tạo"
+                        data-quote-title="Cửa nhôm kính, lan can & mái tôn"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-[13px] font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Đặt lịch khảo sát hạng mục</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- B5 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-[4/3] w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_water_tank_solar.webp"
+                      alt="Lắp đặt bồn nước và máy nước nóng năng lượng mặt trời"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-4 lg:p-5 flex flex-col gap-2.5 flex-1">
+                    <div class="flex items-center gap-2.5">
+                      <div class="w-8 h-8 rounded bg-primary-container flex items-center justify-center shrink-0">
+                        <span class="material-symbols-outlined text-safety-orange text-lg" aria-hidden="true">
+                          solar_power
+                        </span>
+                      </div>
+                      <h4 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                        Bồn nước &amp; năng lượng mặt trời
+                      </h4>
+                    </div>
+                    <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Hàn chân đế sắt V, lắp đặt bồn nước inox, máy nước nóng năng lượng mặt trời và
+                      đi ống chịu nhiệt.
+                    </p>
+                    <div class="pt-1">
+                      <button
+                        type="button"
+                        data-quote-category="Điện nước"
+                        data-quote-title="Bồn nước & năng lượng mặt trời"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-[13px] font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Đặt lịch khảo sát hạng mục</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- B6 -->
+                <article class="group bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm hover:border-outline transition-colors duration-150 flex flex-col h-full">
+                  <div class="aspect-[4/3] w-full overflow-hidden bg-secondary">
+                    <img
+                      src="./images/service_post_construction_cleaning.webp"
+                      alt="Vệ sinh công nghiệp sau xây dựng trước khi bàn giao"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="p-4 lg:p-5 flex flex-col gap-2.5 flex-1">
+                    <div class="flex items-center gap-2.5">
+                      <div class="w-8 h-8 rounded bg-primary-container flex items-center justify-center shrink-0">
+                        <span class="material-symbols-outlined text-safety-orange text-lg" aria-hidden="true">
+                          cleaning_services
+                        </span>
+                      </div>
+                      <h4 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                        Vệ sinh công nghiệp sau xây dựng
+                      </h4>
+                    </div>
+                    <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty flex-1">
+                      Tẩy rửa vết sơn, xi măng trên gạch và kính, lau dọn toàn bộ phòng ốc sạch tinh
+                      tươm trước khi dọn vào ở.
+                    </p>
+                    <div class="pt-1">
+                      <button
+                        type="button"
+                        data-quote-category="Dọn xà bần"
+                        data-quote-title="Vệ sinh công nghiệp sau xây dựng"
+                        class="cursor-pointer inline-flex items-center gap-1.5 font-label text-xs sm:text-[13px] font-semibold text-primary hover:text-primary-hover transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange rounded"
+                      >
+                        <span>Đặt lịch khảo sát hạng mục</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true">
+                          arrow_forward
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. Real Completed Projects (11 Projects Carousel) -->
+        <section id="cong-trinh" class="bg-surface-dim py-10 lg:py-16 border-b border-outline-subtle">
+          <div class="max-w-7xl mx-auto px-4 lg:px-6 flex flex-col gap-6 lg:gap-8">
+            <div class="flex flex-col items-center text-center gap-2.5 max-w-2xl mx-auto">
+              <span class="w-12 h-1 rounded-full bg-safety-orange" aria-hidden="true"></span>
+              <h2 class="font-headline font-bold text-xl sm:text-2xl lg:text-[32px] lg:leading-10 text-on-surface text-balance">
+                Công trình đã hoàn thiện thực tế
+              </h2>
+              <p class="font-body text-sm sm:text-[15px] leading-relaxed text-on-surface-muted text-pretty">
+                Các dự án tiêu biểu do Công Ty Xây Dựng Minh Tâm trực tiếp thi công và bàn giao với
+                chi tiết hạng mục và giá trị quyết toán thực tế.
+              </p>
+            </div>
+
+            <div id="projects-carousel" class="relative w-full">
+              <div class="overflow-hidden -mx-2 md:-mx-3">
+                <div id="projects-track" class="flex transition-transform duration-700 ease-out">
+                  <!-- Project 01 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_binh_tan_55m2.webp"
+                          alt="Cải tạo nhà cấp 4 55m2 tại Quận Bình Tân"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Cải tạo nhà cấp 4 – 55m² (Bình Tân)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Nâng nền chống ngập, đi lại điện nước âm tường và hoàn thiện nội thất cơ bản.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Phần thô &amp; nâng nền 25cm</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">42.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Lát gạch, điện nước &amp; sơn</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">53.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">95.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Project 02 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_go_vap_facade.webp"
+                          alt="Chống thấm và cải tạo mặt tiền 42m2 tại Gò Vấp"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Chống thấm &amp; mặt tiền – 42m² (Gò Vấp)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Xử lý thấm dột sân thượng triệt để và làm mới toàn bộ mặt tiền nhà phố.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Chống thấm Sika sân thượng</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">18.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Ốp gạch &amp; sơn mặt tiền</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">30.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">48.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Project 03 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_thu_duc_mezzanine.webp"
+                          alt="Thi công gác lửng 36m2 tại Thủ Đức"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Làm gác lửng &amp; sơn sửa – 36m² (Thủ Đức)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Mở rộng thêm không gian sinh hoạt với kết cấu thép hộp chịu lực nhẹ và bền.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Khung thép &amp; tấm Cemboard</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">44.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Cầu thang, trần &amp; sơn nước</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">24.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">68.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Project 04 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_binh_chanh_house.webp"
+                          alt="Xây mới nhà cấp 4 65m2 tại Bình Chánh"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Xây mới nhà cấp 4 – 65m² (Bình Chánh)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Thi công trọn gói chìa khóa trao tay cho gia đình 4 người gồm 2 phòng ngủ.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Móng băng &amp; xây thô</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">208.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Mái tôn, gạch, cửa &amp; sơn</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">112.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">320.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Project 05 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_tan_phu_painting.webp"
+                          alt="Sơn sửa toàn bộ nhà phố 2 tầng tại Tân Phú"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Sơn sửa nhà phố 2 tầng – 90m² (Tân Phú)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Cạo bỏ lớp sơn cũ bong tróc, xử lý vết nứt chân chim và sơn lại toàn bộ nhà.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Xử lý nứt &amp; bả matit</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">14.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Sơn lót &amp; 2 lớp Dulux</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">24.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">38.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Project 06 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_district12_rooftop.webp"
+                          alt="Chống thấm và lát lại sân thượng tại Quận 12"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Chống thấm sân thượng – 48m² (Quận 12)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Khắc phục tình trạng thấm dột trần tầng trên, thử nước 48 giờ trước khi lát gạch.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Đục nền &amp; xử lý cổ ống</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">9.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Chống thấm 3 lớp &amp; lát gạch</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">19.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">28.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Project 07 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_tan_binh_mep.webp"
+                          alt="Cải tạo hệ thống điện nước nhà 3 tầng tại Tân Bình"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Cải tạo điện nước 3 tầng (Tân Bình)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Thay thế đường dây tải cũ quá tải và nâng cấp hệ thống cấp thoát nước 3 toilet.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Tủ điện tổng &amp; dây Cadivi</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">16.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Ống PPR &amp; thiết bị 3 toilet</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">19.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">35.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Project 08 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_district7_drywall.webp"
+                          alt="Đóng trần thạch cao và vách ngăn tại Quận 7"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Trần thạch cao &amp; vách ngăn – 75m² (Quận 7)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Thi công trần giật cấp phòng khách và chia thêm 2 phòng ngủ cách âm bông thủy tinh.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Khung Vĩnh Tường &amp; tấm Gyproc</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">17.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Bả mối nối, sơn &amp; đèn LED</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">9.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">26.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Project 09 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_phu_nhuan_demolition.webp"
+                          alt="Tháo dỡ mặt bằng và vận chuyển xà bần tại Phú Nhuận"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Tháo dỡ &amp; giải phóng mặt bằng (Phú Nhuận)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Hoàn trả mặt bằng trống sạch sẽ cho cửa hàng kinh doanh trong hẻm xe ba gác.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Đập phá vách &amp; đục nền</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">11.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Đóng bao &amp; chở 18 khối xà bần</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">10.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">21.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Project 10 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_district8_kitchen_bath.webp"
+                          alt="Cải tạo phòng bếp và khu vệ sinh tại Quận 8"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Cải tạo bếp &amp; 2 nhà vệ sinh (Quận 8)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Làm mới hoàn toàn khu vực ẩm ướt, thay ống thoát và lắp đặt thiết bị vệ sinh đồng bộ.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Chống thấm &amp; ốp lát gạch</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">32.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Đá bếp &amp; thiết bị vệ sinh</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">26.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">58.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Project 11 -->
+                  <div class="w-full md:w-1/3 shrink-0 px-2 md:px-3">
+                    <article class="bg-surface border border-outline-subtle rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                        <img
+                          src="./images/project_binh_thanh_rental.webp"
+                          alt="Hoàn thiện căn hộ dịch vụ 4 phòng tại Bình Thạnh"
+                          loading="lazy"
+                          class="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div class="p-4 lg:p-6 flex flex-col gap-3 flex-1">
+                        <div class="flex flex-col gap-1">
+                          <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface text-balance">
+                            Hoàn thiện 4 phòng cho thuê (Bình Thạnh)
+                          </h3>
+                          <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                            Cải tạo nhà nguyên căn thành 4 phòng khép kín có gác lửng và đồng hồ điện nước riêng.
+                          </p>
+                        </div>
+                        <table class="w-full border-collapse rounded overflow-hidden mt-auto bg-surface-dim">
+                          <tbody>
+                            <tr class="bg-surface-dim">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Ngăn phòng, gác &amp; điện nước</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">74.000.000đ</td>
+                            </tr>
+                            <tr class="bg-surface-container/60">
+                              <td class="px-3 py-2 font-body text-[13px] text-on-surface-muted">Ốp lát, cửa nhôm &amp; sơn</td>
+                              <td class="px-3 py-2 text-right font-mono text-[13px] text-on-surface tabular-nums whitespace-nowrap">46.000.000đ</td>
+                            </tr>
+                          </tbody>
+                          <tfoot>
+                            <tr class="bg-primary text-on-primary">
+                              <td class="px-3 py-2 font-label text-xs font-semibold">Tổng chi phí</td>
+                              <td class="px-3 py-2 text-right font-mono text-[15px] font-semibold tabular-nums whitespace-nowrap">120.000.000đ</td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Carousel Controls -->
+              <div class="flex items-center justify-center gap-4 mt-5 lg:mt-6">
+                <button
+                  id="proj-prev"
+                  type="button"
+                  aria-label="Công trình trước"
+                  class="cursor-pointer w-10 h-10 rounded-full bg-surface border border-outline text-on-surface flex items-center justify-center hover:bg-surface-container transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+                >
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">chevron_left</span>
+                </button>
+
+                <span
+                  id="proj-counter"
+                  class="font-label text-xs sm:text-[13px] font-semibold text-on-surface-muted tabular-nums"
+                >
+                  Dự án tiêu biểu 1 – 3 / 11
+                </span>
+
+                <button
+                  id="proj-next"
+                  type="button"
+                  aria-label="Công trình tiếp theo"
+                  class="cursor-pointer w-10 h-10 rounded-full bg-surface border border-outline text-on-surface flex items-center justify-center hover:bg-surface-container transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+                >
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. Transparent Reference Pricing Table -->
+        <section id="bang-gia" class="bg-surface py-10 lg:py-16 border-b border-outline-subtle">
+          <div class="max-w-7xl mx-auto px-4 lg:px-6 flex flex-col gap-6 lg:gap-8">
+            <div class="flex flex-col items-center text-center gap-2.5 max-w-2xl mx-auto">
+              <span class="w-12 h-1 rounded-full bg-safety-orange" aria-hidden="true"></span>
+              <h2 class="font-headline font-bold text-xl sm:text-2xl lg:text-[32px] lg:leading-10 text-on-surface text-balance">
+                Bảng giá tham khảo minh bạch
+              </h2>
+              <p class="font-body text-sm sm:text-[15px] leading-relaxed text-on-surface-muted text-pretty">
+                Đơn giá dưới đây giúp gia chủ dự trù ngân sách ban đầu. Sau khi khảo sát thực tế,
+                Minh Tâm gửi bảng dự toán chi tiết từng hạng mục trước khi làm.
+              </p>
+            </div>
+
+            <!-- Interactive Filter Tabs -->
+            <div class="flex justify-center">
+              <div
+                id="pricing-tabs"
+                role="tablist"
+                aria-label="Lọc hạng mục bảng giá"
+                class="inline-flex flex-wrap items-center justify-center gap-1 p-1 bg-surface-container rounded-lg border border-outline-subtle"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  data-filter="all"
+                  class="cursor-pointer px-3.5 py-2 text-xs sm:text-[13px] font-label font-semibold rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 bg-surface text-primary shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+                >
+                  Tất cả hạng mục
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  data-filter="xay-dung"
+                  class="cursor-pointer px-3.5 py-2 text-xs sm:text-[13px] font-label font-semibold rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 text-on-surface-muted hover:text-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+                >
+                  Xây thô &amp; Cải tạo
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  data-filter="hoan-thien"
+                  class="cursor-pointer px-3.5 py-2 text-xs sm:text-[13px] font-label font-semibold rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 text-on-surface-muted hover:text-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+                >
+                  Sơn &amp; Chống thấm
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  data-filter="ky-thuat"
+                  class="cursor-pointer px-3.5 py-2 text-xs sm:text-[13px] font-label font-semibold rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 text-on-surface-muted hover:text-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+                >
+                  Điện nước &amp; Xà bần
+                </button>
+              </div>
+            </div>
+
+            <!-- Pricing Table -->
+            <div class="w-full overflow-x-auto bg-surface border border-outline-subtle rounded-xl shadow-sm">
+              <!-- Desktop / Tablet 4-Column Table -->
+              <table class="hidden sm:table w-full text-left border-collapse">
+                <thead class="bg-surface-container border-b border-outline-subtle">
+                  <tr>
+                    <th scope="col" class="px-4 lg:px-6 py-4">
+                      <span class="font-label text-[13px] font-semibold text-on-surface whitespace-nowrap">
+                        Hạng mục
+                      </span>
+                    </th>
+                    <th scope="col" class="px-4 lg:px-6 py-4">
+                      <span class="font-label text-[13px] font-semibold text-on-surface whitespace-nowrap">
+                        Đơn vị
+                      </span>
+                    </th>
+                    <th scope="col" class="px-4 lg:px-6 py-4">
+                      <span class="font-label text-[13px] font-semibold text-on-surface">
+                        Ghi chú vật tư / phạm vi
+                      </span>
+                    </th>
+                    <th scope="col" class="px-4 lg:px-6 py-4 text-right">
+                      <span class="font-label text-[13px] font-semibold text-on-surface whitespace-nowrap">
+                        Giá tham khảo
+                      </span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-outline-subtle">
+                  <tr data-pricing-category="xay-dung" class="hover:bg-surface-dim transition-colors duration-150">
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-label text-[15px] font-semibold text-on-surface">Xây thô nhà cấp 4</span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-body text-[15px] text-on-surface-muted whitespace-nowrap">m² sàn</span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-body text-[13px] text-on-surface-muted">
+                        Bao gồm nhân công &amp; vật tư thô (xi măng, cát, đá, thép, gạch)
+                      </span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4 text-right tabular-nums">
+                      <span class="font-mono text-[15px] font-semibold text-primary whitespace-nowrap">Từ 3.200.000đ</span>
+                    </td>
+                  </tr>
+                  <tr data-pricing-category="hoan-thien" class="hover:bg-surface-dim transition-colors duration-150">
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-label text-[15px] font-semibold text-on-surface">Nhân công sơn sửa nhà cũ</span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-body text-[15px] text-on-surface-muted whitespace-nowrap">m² tường</span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-body text-[13px] text-on-surface-muted">
+                        Vệ sinh, dặm vá vết nứt, lăn 1 lớp lót + 2 lớp phủ
+                      </span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4 text-right tabular-nums">
+                      <span class="font-mono text-[15px] font-semibold text-primary whitespace-nowrap">Từ 45.000đ</span>
+                    </td>
+                  </tr>
+                  <tr data-pricing-category="hoan-thien" class="hover:bg-surface-dim transition-colors duration-150">
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-label text-[15px] font-semibold text-on-surface">Chống thấm sân thượng, toilet</span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-body text-[15px] text-on-surface-muted whitespace-nowrap">m²</span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-body text-[13px] text-on-surface-muted">
+                        Vật tư Sika/Kova chuẩn hãng, thử nước trước khi lát gạch
+                      </span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4 text-right tabular-nums">
+                      <span class="font-mono text-[15px] font-semibold text-primary whitespace-nowrap">Từ 180.000đ</span>
+                    </td>
+                  </tr>
+                  <tr data-pricing-category="ky-thuat" class="hover:bg-surface-dim transition-colors duration-150">
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-label text-[15px] font-semibold text-on-surface">Sửa chữa điện nước theo hạng mục</span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-body text-[15px] text-on-surface-muted whitespace-nowrap">Hạng mục</span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-body text-[13px] text-on-surface-muted">
+                        Thay thiết bị vệ sinh, xử lý rò rỉ, kéo dây, lắp CB chống giật
+                      </span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4 text-right tabular-nums">
+                      <span class="font-mono text-[15px] font-semibold text-primary whitespace-nowrap">Từ 250.000đ</span>
+                    </td>
+                  </tr>
+                  <tr data-pricing-category="ky-thuat" class="hover:bg-surface-dim transition-colors duration-150">
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-label text-[15px] font-semibold text-on-surface">Thu gom &amp; vận chuyển xà bần</span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-body text-[15px] text-on-surface-muted whitespace-nowrap">Chuyến / khối</span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4">
+                      <span class="font-body text-[13px] text-on-surface-muted">
+                        Đóng bao, bốc xếp từ hẻm nhỏ ra xe và quét dọn sạch mặt bằng
+                      </span>
+                    </td>
+                    <td class="px-4 lg:px-6 py-4 text-right tabular-nums">
+                      <span class="font-mono text-[15px] font-semibold text-primary whitespace-nowrap">Từ 350.000đ</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <!-- Mobile 2-Column Compact Table -->
+              <table class="sm:hidden w-full text-left border-collapse">
+                <thead class="bg-surface-container border-b border-outline-subtle">
+                  <tr>
+                    <th scope="col" class="px-3.5 py-2.5">
+                      <span class="font-label text-xs font-semibold text-on-surface">Hạng mục</span>
+                    </th>
+                    <th scope="col" class="px-3.5 py-2.5 text-right">
+                      <span class="font-label text-xs font-semibold text-on-surface whitespace-nowrap">
+                        Giá tham khảo
+                      </span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-outline-subtle">
+                  <tr data-pricing-category="xay-dung">
+                    <td class="px-3.5 py-3">
+                      <div class="flex flex-col gap-0.5">
+                        <span class="font-label text-[13px] font-semibold text-on-surface">Xây thô nhà cấp 4</span>
+                        <span class="font-body text-xs text-on-surface-muted">Đơn vị: m² sàn · Vật tư thô &amp; nhân công</span>
+                      </div>
+                    </td>
+                    <td class="px-3.5 py-3 text-right align-top tabular-nums">
+                      <span class="font-mono text-sm font-semibold text-primary whitespace-nowrap">Từ 3.200.000đ</span>
+                    </td>
+                  </tr>
+                  <tr data-pricing-category="hoan-thien">
+                    <td class="px-3.5 py-3">
+                      <div class="flex flex-col gap-0.5">
+                        <span class="font-label text-[13px] font-semibold text-on-surface">Nhân công sơn sửa nhà cũ</span>
+                        <span class="font-body text-xs text-on-surface-muted">Đơn vị: m² tường · Dặm vá, 1 lót + 2 phủ</span>
+                      </div>
+                    </td>
+                    <td class="px-3.5 py-3 text-right align-top tabular-nums">
+                      <span class="font-mono text-sm font-semibold text-primary whitespace-nowrap">Từ 45.000đ</span>
+                    </td>
+                  </tr>
+                  <tr data-pricing-category="hoan-thien">
+                    <td class="px-3.5 py-3">
+                      <div class="flex flex-col gap-0.5">
+                        <span class="font-label text-[13px] font-semibold text-on-surface">Chống thấm sân thượng, toilet</span>
+                        <span class="font-body text-xs text-on-surface-muted">Đơn vị: m² · Sika/Kova chuẩn hãng, thử nước</span>
+                      </div>
+                    </td>
+                    <td class="px-3.5 py-3 text-right align-top tabular-nums">
+                      <span class="font-mono text-sm font-semibold text-primary whitespace-nowrap">Từ 180.000đ</span>
+                    </td>
+                  </tr>
+                  <tr data-pricing-category="ky-thuat">
+                    <td class="px-3.5 py-3">
+                      <div class="flex flex-col gap-0.5">
+                        <span class="font-label text-[13px] font-semibold text-on-surface">Sửa chữa điện nước theo hạng mục</span>
+                        <span class="font-body text-xs text-on-surface-muted">Đơn vị: Hạng mục · Thiết bị, rò rỉ, CB</span>
+                      </div>
+                    </td>
+                    <td class="px-3.5 py-3 text-right align-top tabular-nums">
+                      <span class="font-mono text-sm font-semibold text-primary whitespace-nowrap">Từ 250.000đ</span>
+                    </td>
+                  </tr>
+                  <tr data-pricing-category="ky-thuat">
+                    <td class="px-3.5 py-3">
+                      <div class="flex flex-col gap-0.5">
+                        <span class="font-label text-[13px] font-semibold text-on-surface">Thu gom &amp; vận chuyển xà bần</span>
+                        <span class="font-body text-xs text-on-surface-muted">Đơn vị: Chuyến / khối · Đóng bao hẻm nhỏ</span>
+                      </div>
+                    </td>
+                    <td class="px-3.5 py-3 text-right align-top tabular-nums">
+                      <span class="font-mono text-sm font-semibold text-primary whitespace-nowrap">Từ 350.000đ</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Disclaimer Box -->
+            <div class="flex items-start gap-3 p-4 rounded-xl bg-surface-dim border border-outline-subtle">
+              <span class="material-symbols-outlined text-safety-orange text-xl shrink-0 mt-0.5" aria-hidden="true">
+                info
+              </span>
+              <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                <strong class="text-on-surface font-semibold">Lưu ý:</strong> Đơn giá thực tế phụ
+                thuộc vào hiện trạng công trình, hẻm vận chuyển và chủng loại vật tư gia chủ lựa
+                chọn. Minh Tâm luôn <strong>khảo sát tận nơi miễn phí</strong> và chốt giá trọn gói
+                bằng văn bản trước khi thi công.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. 4-Step Work Process -->
+        <section id="quy-trinh" class="bg-surface-dim py-10 lg:py-16 border-b border-outline-subtle">
+          <div class="max-w-7xl mx-auto px-4 lg:px-6 flex flex-col gap-6 lg:gap-8">
+            <div class="flex flex-col items-center text-center gap-2.5 max-w-2xl mx-auto">
+              <span class="w-12 h-1 rounded-full bg-safety-orange" aria-hidden="true"></span>
+              <h2 class="font-headline font-bold text-xl sm:text-2xl lg:text-[32px] lg:leading-10 text-on-surface text-balance">
+                Quy trình làm việc 4 bước rõ ràng
+              </h2>
+              <p class="font-body text-sm sm:text-[15px] leading-relaxed text-on-surface-muted text-pretty">
+                Nhanh gọn, đúng hẹn và tôn trọng không gian sinh hoạt của gia đình anh chị.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 lg:gap-6 items-stretch">
+              <div class="bg-surface border border-outline-subtle rounded-xl p-4 lg:p-6 flex sm:flex-col items-start gap-3.5 lg:gap-4 h-full">
+                <span class="w-8 h-8 lg:w-9 lg:h-9 rounded-full bg-primary text-on-primary font-mono text-[15px] font-semibold flex items-center justify-center shrink-0 tabular-nums">
+                  1
+                </span>
+                <div class="flex flex-col gap-1.5">
+                  <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface">Khảo sát tận nơi</h3>
+                  <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                    Thợ chính đến kiểm tra hiện trạng trong 24h, đo đạc kỹ và tư vấn phương án tiết
+                    kiệm nhất.
+                  </p>
+                </div>
+              </div>
+
+              <div class="bg-surface border border-outline-subtle rounded-xl p-4 lg:p-6 flex sm:flex-col items-start gap-3.5 lg:gap-4 h-full">
+                <span class="w-8 h-8 lg:w-9 lg:h-9 rounded-full bg-primary text-on-primary font-mono text-[15px] font-semibold flex items-center justify-center shrink-0 tabular-nums">
+                  2
+                </span>
+                <div class="flex flex-col gap-1.5">
+                  <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface">Báo giá chi tiết</h3>
+                  <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                    Bóc tách từng hạng mục nhân công, vật tư và tiến độ rõ ràng, cam kết không phát
+                    sinh vô lý.
+                  </p>
+                </div>
+              </div>
+
+              <div class="bg-surface border border-outline-subtle rounded-xl p-4 lg:p-6 flex sm:flex-col items-start gap-3.5 lg:gap-4 h-full">
+                <span class="w-8 h-8 lg:w-9 lg:h-9 rounded-full bg-primary text-on-primary font-mono text-[15px] font-semibold flex items-center justify-center shrink-0 tabular-nums">
+                  3
+                </span>
+                <div class="flex flex-col gap-1.5">
+                  <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface">Thi công gọn gàng</h3>
+                  <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                    Che chắn đồ đạc cẩn thận, làm đúng kỹ thuật, thu gom xà bần cuối ngày để giữ vệ
+                    sinh khu vực.
+                  </p>
+                </div>
+              </div>
+
+              <div class="bg-surface border border-outline-subtle rounded-xl p-4 lg:p-6 flex sm:flex-col items-start gap-3.5 lg:gap-4 h-full">
+                <span class="w-8 h-8 lg:w-9 lg:h-9 rounded-full bg-primary text-on-primary font-mono text-[15px] font-semibold flex items-center justify-center shrink-0 tabular-nums">
+                  4
+                </span>
+                <div class="flex flex-col gap-1.5">
+                  <h3 class="font-title font-semibold text-base lg:text-lg text-on-surface">Nghiệm thu &amp; Bảo hành</h3>
+                  <p class="font-body text-[13px] leading-relaxed text-on-surface-muted text-pretty">
+                    Kiểm tra từng chi tiết cùng gia chủ, bàn giao sạch sẽ và bảo hành thấm dột, kết
+                    cấu 12–24 tháng.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6B. Customer Testimonials Section -->
+        <section id="danh-gia" class="bg-surface py-10 lg:py-16 border-b border-outline-subtle">
+          <div class="max-w-7xl mx-auto px-4 lg:px-6 flex flex-col gap-6 lg:gap-8">
+            <div class="flex flex-col items-center text-center gap-2.5 max-w-2xl mx-auto">
+              <span class="w-12 h-1 rounded-full bg-safety-orange" aria-hidden="true"></span>
+              <h2 class="font-headline font-bold text-xl sm:text-2xl lg:text-[32px] lg:leading-10 text-on-surface text-balance">
+                Đánh giá từ khách hàng đã thi công
+              </h2>
+              <p class="font-body text-sm sm:text-[15px] leading-relaxed text-on-surface-muted text-pretty">
+                Sự hài lòng của gia chủ về chất lượng kỹ thuật, tiến độ và thái độ làm việc là uy
+                tín lớn nhất của Công Ty Xây Dựng Minh Tâm.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 items-stretch">
+              <article class="bg-surface-dim border border-outline-subtle rounded-xl p-5 lg:p-6 flex flex-col justify-between gap-4 h-full">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center gap-1 text-safety-orange" aria-label="Đánh giá 5 sao">
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                  </div>
+                  <p class="font-body text-sm lg:text-[15px] leading-relaxed text-on-surface text-pretty">
+                    "Nhà tôi nâng nền và cải tạo lại toàn bộ phòng khách ở Bình Tân. Đội thợ Minh Tâm
+                    làm rất gọn, báo giá sao thu vậy không phát sinh, xong còn dọn rửa sạch sẽ."
+                  </p>
+                </div>
+                <footer class="pt-3 border-t border-outline-subtle flex flex-col gap-0.5">
+                  <span class="font-label text-sm lg:text-[15px] font-semibold text-on-surface">Anh Nguyễn Văn Hùng</span>
+                  <span class="font-body text-[13px] text-on-surface-muted">Cải tạo nhà cấp 4 – Quận Bình Tân</span>
+                </footer>
+              </article>
+
+              <article class="bg-surface-dim border border-outline-subtle rounded-xl p-5 lg:p-6 flex flex-col justify-between gap-4 h-full">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center gap-1 text-safety-orange" aria-label="Đánh giá 5 sao">
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                  </div>
+                  <p class="font-body text-sm lg:text-[15px] leading-relaxed text-on-surface text-pretty">
+                    "Sân thượng bị thấm mấy năm nay gọi nhiều chỗ chưa hết, anh Tâm khảo sát tìm
+                    đúng nguyên nhân cổ ống, xử lý 3 lớp Sika và thử nước kỹ. Mùa mưa vừa rồi khô
+                    ráo hoàn toàn."
+                  </p>
+                </div>
+                <footer class="pt-3 border-t border-outline-subtle flex flex-col gap-0.5">
+                  <span class="font-label text-sm lg:text-[15px] font-semibold text-on-surface">Chị Trần Thị Lan Anh</span>
+                  <span class="font-body text-[13px] text-on-surface-muted">Chống thấm &amp; mặt tiền – Quận Gò Vấp</span>
+                </footer>
+              </article>
+
+              <article class="bg-surface-dim border border-outline-subtle rounded-xl p-5 lg:p-6 flex flex-col justify-between gap-4 h-full">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center gap-1 text-safety-orange" aria-label="Đánh giá 5 sao">
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                  </div>
+                  <p class="font-body text-sm lg:text-[15px] leading-relaxed text-on-surface text-pretty">
+                    "Tôi làm thêm gác lửng sắt hộp và đi lại điện nước cho 4 phòng ở Thủ Đức. Kỹ sư
+                    tư vấn kết cấu rất chắc chắn, bàn giao đúng hẹn như hợp đồng đã ký."
+                  </p>
+                </div>
+                <footer class="pt-3 border-t border-outline-subtle flex flex-col gap-0.5">
+                  <span class="font-label text-sm lg:text-[15px] font-semibold text-on-surface">Cô Phạm Ngọc Mai</span>
+                  <span class="font-body text-[13px] text-on-surface-muted">Làm gác lửng &amp; điện nước – TP. Thủ Đức</span>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. Quote & Contact Section -->
+        <section id="bao-gia" class="bg-surface-dim py-10 lg:py-16">
+          <div class="max-w-7xl mx-auto px-4 lg:px-6 flex flex-col gap-6 lg:gap-8">
+            <div class="flex flex-col items-center text-center gap-2.5 max-w-2xl mx-auto">
+              <span class="w-12 h-1 rounded-full bg-safety-orange" aria-hidden="true"></span>
+              <h2 class="font-headline font-bold text-xl sm:text-2xl lg:text-[32px] lg:leading-10 text-on-surface text-balance">
+                Đặt lịch khảo sát &amp; nhận báo giá miễn phí
+              </h2>
+              <p class="font-body text-sm sm:text-[15px] leading-relaxed text-on-surface-muted text-pretty">
+                Anh chị để lại số điện thoại hoặc gọi trực tiếp, kỹ thuật viên Minh Tâm sẽ liên hệ
+                hẹn giờ khảo sát thuận tiện nhất.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+              <!-- Left Column: Local Info -->
+              <div class="lg:col-span-5 flex flex-col gap-4">
+                <div class="flex flex-col gap-4 p-5 lg:p-6 rounded-xl bg-surface border border-outline-subtle shadow-sm">
+                  <div class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-safety-orange text-xl shrink-0 mt-0.5" aria-hidden="true">
+                      location_on
+                    </span>
+                    <div class="flex flex-col gap-1">
+                      <span class="font-label text-[13px] font-semibold text-on-surface">Khu vực phục vụ</span>
+                      <span class="font-body text-[13px] leading-relaxed text-on-surface-muted">
+                        Toàn TP.HCM (Bình Tân, Tân Phú, Gò Vấp, Quận 12, Thủ Đức, Bình Chánh) &amp;
+                        các khu vực lân cận.
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-safety-orange text-xl shrink-0 mt-0.5" aria-hidden="true">
+                      schedule
+                    </span>
+                    <div class="flex flex-col gap-1">
+                      <span class="font-label text-[13px] font-semibold text-on-surface">Giờ làm việc</span>
+                      <span class="font-body text-[13px] leading-relaxed text-on-surface-muted">
+                        Thứ 2 – Chủ Nhật: 07:00 – 19:00 (Khảo sát cả cuối tuần theo lịch gia chủ)
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-safety-orange text-xl shrink-0 mt-0.5" aria-hidden="true">
+                      call
+                    </span>
+                    <div class="flex flex-col gap-1">
+                      <span class="font-label text-[13px] font-semibold text-on-surface">Điện thoại / Zalo trực tiếp</span>
+                      <a
+                        href="tel:0909xxxxxx"
+                        class="font-mono text-[15px] font-semibold text-primary hover:underline tabular-nums"
+                      >
+                        0909.xxx.xxx (Anh Tâm)
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="pt-2 border-t border-outline-subtle flex flex-wrap gap-2.5">
+                    <a
+                      href="https://zalo.me/0909xxxxxx"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-zalo-blue text-on-zalo-blue hover:opacity-90 transition-opacity font-label text-[13px] font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zalo-blue"
+                    >
+                      <span class="material-symbols-outlined text-base" aria-hidden="true">chat</span>
+                      <span>Nhắn Zalo tư vấn nhanh</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column: Quote Request Form / Success Card -->
+              <div class="lg:col-span-7">
+                <form
+                  id="quote-form"
+                  novalidate
+                  class="bg-surface border border-outline-subtle rounded-xl p-5 lg:p-8 flex flex-col gap-5 shadow-sm"
+                >
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <label class="flex flex-col gap-1.5 w-full">
+                      <span class="font-label text-[13px] font-semibold text-on-surface">Họ và tên *</span>
+                      <input
+                        id="customer-name"
+                        type="text"
+                        required
+                        placeholder="Ví dụ: Anh Tuấn – Bình Tân"
+                        class="w-full px-3.5 py-2.5 rounded border border-outline bg-surface text-on-surface placeholder:text-on-surface-muted/70 focus:border-safety-orange focus:outline-none focus:ring-2 focus:ring-safety-orange/25 font-body text-[15px]"
+                      />
+                    </label>
+
+                    <label class="flex flex-col gap-1.5 w-full">
+                      <span class="font-label text-[13px] font-semibold text-on-surface">Số điện thoại / Zalo *</span>
+                      <div class="relative flex items-center">
+                        <span
+                          aria-hidden="true"
+                          class="material-symbols-outlined absolute left-3 text-on-surface-muted text-lg"
+                        >
+                          call
+                        </span>
+                        <input
+                          id="customer-phone"
+                          type="tel"
+                          required
+                          inputmode="numeric"
+                          placeholder="0909 xxx xxx"
+                          class="w-full pl-10 pr-3.5 py-2.5 rounded border border-outline bg-surface text-on-surface placeholder:text-on-surface-muted/70 focus:border-safety-orange focus:outline-none focus:ring-2 focus:ring-safety-orange/25 font-body text-[15px] tabular-nums"
+                        />
+                      </div>
+                    </label>
+                  </div>
+
+                  <!-- Service Checkboxes -->
+                  <div class="flex flex-col gap-2">
+                    <span class="font-label text-[13px] font-semibold text-on-surface">Hạng mục anh chị đang cần</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                      <label class="flex items-center gap-2.5 p-3 rounded border cursor-pointer transition-colors border-outline-subtle bg-surface-dim hover:border-outline">
+                        <input
+                          type="checkbox"
+                          name="service"
+                          value="Xây nhà cấp 4"
+                          class="w-4 h-4 rounded border-outline text-primary accent-primary focus:ring-safety-orange"
+                        />
+                        <span class="font-body text-sm lg:text-[15px] text-on-surface">Xây nhà cấp 4</span>
+                      </label>
+
+                      <label class="flex items-center gap-2.5 p-3 rounded border cursor-pointer transition-colors border-safety-orange/60 bg-primary-container/30">
+                        <input
+                          type="checkbox"
+                          name="service"
+                          value="Sửa chữa cải tạo"
+                          checked
+                          class="w-4 h-4 rounded border-outline text-primary accent-primary focus:ring-safety-orange"
+                        />
+                        <span class="font-body text-sm lg:text-[15px] text-on-surface">Sửa chữa cải tạo</span>
+                      </label>
+
+                      <label class="flex items-center gap-2.5 p-3 rounded border cursor-pointer transition-colors border-outline-subtle bg-surface-dim hover:border-outline">
+                        <input
+                          type="checkbox"
+                          name="service"
+                          value="Điện nước"
+                          class="w-4 h-4 rounded border-outline text-primary accent-primary focus:ring-safety-orange"
+                        />
+                        <span class="font-body text-sm lg:text-[15px] text-on-surface">Điện nước</span>
+                      </label>
+
+                      <label class="flex items-center gap-2.5 p-3 rounded border cursor-pointer transition-colors border-outline-subtle bg-surface-dim hover:border-outline">
+                        <input
+                          type="checkbox"
+                          name="service"
+                          value="Dọn xà bần"
+                          class="w-4 h-4 rounded border-outline text-primary accent-primary focus:ring-safety-orange"
+                        />
+                        <span class="font-body text-sm lg:text-[15px] text-on-surface">Dọn xà bần</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- Optional Note -->
+                  <label class="flex flex-col gap-1.5 w-full">
+                    <span class="font-label text-[13px] font-semibold text-on-surface">
+                      Ghi chú hiện trạng / khu vực (không bắt buộc)
+                    </span>
+                    <input
+                      id="quote-note"
+                      type="text"
+                      placeholder="Ví dụ: Sân thượng 40m² bị thấm, hẻm 3m tại Gò Vấp"
+                      class="w-full px-3.5 py-2.5 rounded border border-outline bg-surface text-on-surface placeholder:text-on-surface-muted/70 focus:border-safety-orange focus:outline-none focus:ring-2 focus:ring-safety-orange/25 font-body text-sm"
+                    />
+                  </label>
+
+                  <!-- Inline Validation Alert -->
+                  <div
+                    id="quote-error"
+                    role="alert"
+                    class="hidden flex items-center gap-2 px-3.5 py-2.5 rounded bg-primary-container text-on-primary-container border border-safety-orange/30 text-[13px] font-medium"
+                  >
+                    <span class="material-symbols-outlined text-lg shrink-0" aria-hidden="true">error</span>
+                    <span id="quote-error-text"></span>
+                  </div>
+
+                  <button
+                    type="submit"
+                    class="cursor-pointer w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-150 font-label text-[15px] font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+                  >
+                    <span class="material-symbols-outlined text-lg" aria-hidden="true">send</span>
+                    <span>Gửi Yêu Cầu Khảo Sát</span>
+                  </button>
+                </form>
+
+                <!-- Confirmation State -->
+                <div
+                  id="form-success"
+                  class="hidden animate-success-card bg-surface border border-outline-subtle rounded-xl p-6 lg:p-8 min-h-[396px] flex flex-col items-center justify-center text-center gap-4 shadow-sm"
+                  role="status"
+                >
+                  <div class="animate-check-pop w-16 h-16 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+                    <span class="material-symbols-outlined text-3xl" aria-hidden="true">check_circle</span>
+                  </div>
+                  <div class="flex flex-col gap-1.5 max-w-md">
+                    <h3 class="font-headline font-bold text-xl lg:text-2xl text-on-surface">
+                      Đã tiếp nhận yêu cầu!
+                    </h3>
+                    <p class="font-body text-sm lg:text-[15px] leading-relaxed text-on-surface-muted">
+                      Cảm ơn <strong id="success-customer-name" class="text-on-surface"></strong> (<span
+                        id="success-customer-phone"
+                        class="font-mono tabular-nums text-on-surface"
+                      ></span
+                      >). Công Ty Xây Dựng Minh Tâm đã ghi nhận hạng mục
+                      <strong id="success-services" class="text-on-surface"></strong> và sẽ liên hệ
+                      hẹn lịch khảo sát trong thời gian sớm nhất.
+                    </p>
+                  </div>
+                  <button
+                    id="btn-reset-form"
+                    type="button"
+                    class="cursor-pointer mt-2 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-surface-dim border border-outline text-on-surface hover:bg-surface-container transition-colors duration-150 font-label text-[13px] font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+                  >
+                    <span class="material-symbols-outlined text-lg" aria-hidden="true">refresh</span>
+                    <span>Gửi yêu cầu khác</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="bg-secondary text-on-secondary pt-8 pb-20 sm:py-8">
+        <div class="max-w-7xl mx-auto px-4 lg:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <span class="font-title font-semibold text-base lg:text-lg text-on-secondary">
+              Công Ty Xây Dựng Minh Tâm
+            </span>
+            <span class="font-body text-[13px] text-outline">
+              Đơn vị thi công xây dựng &amp; cải tạo dân dụng — Chuẩn mực từng công trình.
+            </span>
+          </div>
+          <div class="flex flex-wrap items-center gap-5">
+            <a
+              href="tel:0909xxxxxx"
+              class="font-body text-[13px] text-outline hover:text-on-secondary transition-colors tabular-nums"
+            >
+              Hotline: 0909.xxx.xxx
+            </a>
+            <span class="font-body text-[13px] text-outline">© 2026 Minh Tâm</span>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Floating Quick Actions: Page Top, Zalo, Call -->
+      <div
+        id="floating-actions"
+        aria-label="Liên hệ nhanh"
+        class="fixed bottom-4 right-4 z-40 flex flex-row sm:flex-col items-center gap-2 transition-all duration-200 ease-out opacity-0 translate-y-4 pointer-events-none"
+      >
+        <button
+          id="btn-page-top"
+          type="button"
+          title="Lên đầu trang"
+          aria-label="Lên đầu trang"
+          class="cursor-pointer w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-secondary/95 text-on-secondary border border-outline/40 shadow-md flex items-center justify-center hover:bg-secondary transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+        >
+          <span class="material-symbols-outlined text-base sm:text-lg" aria-hidden="true">arrow_upward</span>
+        </button>
+
+        <a
+          href="https://zalo.me/0909xxxxxx"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Nhắn Zalo: 0909.xxx.xxx"
+          aria-label="Nhắn Zalo tư vấn"
+          class="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-zalo-blue text-on-zalo-blue shadow-md flex items-center justify-center hover:opacity-90 transition-opacity duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zalo-blue"
+        >
+          <span class="font-label text-[11px] sm:text-xs font-bold tracking-tight">Zalo</span>
+        </a>
+
+        <a
+          href="tel:0909xxxxxx"
+          title="Gọi ngay: 0909.xxx.xxx"
+          aria-label="Gọi ngay 0909.xxx.xxx"
+          class="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-primary text-on-primary shadow-md flex items-center justify-center hover:bg-primary-hover transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange"
+        >
+          <span class="animate-fab-ring material-symbols-outlined text-base sm:text-lg" aria-hidden="true">
+            call
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <script defer src="./assets/js/data.js"></script>
+    <script defer src="./assets/js/site.js"></script>
   </body>
 </html>
