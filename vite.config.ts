@@ -50,6 +50,10 @@ function staticAssetsPlugin(): Plugin {
       if (fs.existsSync(rootReadme)) {
         fs.copyFileSync(rootReadme, path.resolve(distDir, 'README.md'));
       }
+      const rootFavicon = path.resolve(__dirname, 'favicon.ico');
+      if (fs.existsSync(rootFavicon)) {
+        fs.copyFileSync(rootFavicon, path.resolve(distDir, 'favicon.ico'));
+      }
     },
   };
 }
